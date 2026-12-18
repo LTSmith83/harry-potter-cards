@@ -1,12 +1,17 @@
 
 export default function Footer() {
   return (
-    <footer className="bg-[#1a1a2e] text-white border-t-2 border-[#c9a227] py-5 text-center">
-      <p className="text-sm">
-        © 2026 Harry Potter Archive. All rights reserved.
+    <footer className="bg-[#202630] border-t border-[#343a45] py-8 text-center">
+      <p className="font-display text-[#c9a76a] text-lg">
+        Harry Potter Character Archive
       </p>
-      <p className="text-xs text-gray-400 mt-2">
-        A Harry Potter API Project
+
+      <p className="text-gray-400 text-sm mt-2">
+        2026 | Next.js and Harry Potter API Project
+      </p>
+
+      <p className="text-gray-400 text-xs mt-2">
+        An unofficial educational project.
       </p>
     </footer>
   );

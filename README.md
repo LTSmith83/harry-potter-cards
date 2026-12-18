@@ -1,36 +1,75 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
 
-## Getting Started
+# Harry Potter Character Archive
 
-First, run the development server:
+A responsive web application that displays live character
+data from the Harry Potter API using Next.js, React,
+and Tailwind CSS.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## Design Process
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+During Week 4, I created a low-fidelity wireframe in Figma
+to establish the layout and structure of the character
+cards. I then developed a high-fidelity design using a
+dark color palette, gold accents, serif headings, and
+consistent spacing to reflect the Harry Potter theme.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+During Week 5, I translated my Figma design into a
+functional Next.js application. I created reusable
+Header, Footer, CardList, and CharacterCard components
+to maintain consistency throughout the application.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Features
 
-## Learn More
+- Live Harry Potter API integration
+- Dynamic character cards using React map()
+- Responsive desktop, tablet, and mobile layouts
+- Custom Cinzel and Inter typography
+- House filtering
+- Hover effects and transitions
+- Loading and error states
+- Missing image handling
 
-To learn more about Next.js, take a look at the following resources:
+## Technologies Used
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- Figma
+- Next.js
+- React
+- JavaScript
+- Tailwind CSS
+- Harry Potter API
+- GitHub
+- Vercel
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## API
 
-## Deploy on Vercel
+https://hp-api.onrender.com/api/characters
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Run Locally
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Install dependencies:
+
+    npm install
+
+Start the development server:
+
+    npm run dev
+
+Open http://localhost:3000 in your browser.
+
+## Deployment
+
+The project is hosted on GitHub and deployed through
+Vercel. Updates pushed to the main branch trigger
+a new deployment.
+
+## Project Reflection
+
+This project demonstrated how a Figma prototype can
+be translated into a functional, data-driven application.
+Reusable components and responsive styling helped
+maintain design consistency while displaying dynamic
+API content.
+
+## Author
+
+Latese Smith
